@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>One Event</title>
+    <link rel="stylesheet" href="Party.css">
+    <style>
+
+.container {
+  display: flex;
+  min-height: 100vh;
+}
+
+.left-section {
+  position: relative;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.background-img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(1);
+  z-index: 1;
+}
+
+.left-overlay {
+  position: relative;
+  z-index: 2;
+  color: #fff;
+  text-align: left;
+  max-width: 80%;
+}
+
+.left-overlay h1 {
+  font-size: 3rem;
+  font-weight: bold;
+  line-height: 1.15;
+}
+
+.sub-text {
+  margin-top: 1.5rem;
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+.right-section {
+  background: #656565;
+  color: #fff;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.login-box {
+  width: 100%;
+  max-width: 400px;
+  background: transparent;
+  padding: 40px 30px;
+  border-radius: 6px;
+  box-shadow: none;
+}
+
+.login-box h2 {
+  margin-bottom: 8px;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.login-box p {
+  margin-bottom: 18px;
+  font-size: 0.97rem;
+  font-weight: 400;
+}
+
+.login-box input[type="email"],
+.login-box input[type="password"] {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 18px;
+  border: 1px solid #bdbdbd;
+  border-radius: 4px;
+  font-size: 1rem;
+  background: #f4f4f4;
+}
+
+.remember-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.remember-row input[type="checkbox"] {
+  margin-right: 7px;
+}
+
+.login-box button {
+  width: 100%;
+  padding: 12px 0;
+  background: #fff;
+  color: #393939;
+  font-size: 1.08rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+  margin-bottom: 5px;
+  transition: background .15s;
+}
+
+.login-box button:hover {
+  background: #e6e6e6;
+}
+
+.register-link {
+  color: #eaeaea;
+  font-size: 0.97rem;
+  margin-top: 16px;
+}
+
+.register-link a {
+  color: #59a3ff;
+  text-decoration: none;
+  margin-left: 2px;
+}
+
+@media (max-width: 900px) {
+  .container {
+    flex-direction: column;
+  }
+  .left-section, .right-section {
+    flex: none;
+    width: 100%;
+    min-height: 350px;
+  }
+  .login-box {
+    margin: 40px auto;
+  }
+}
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <span class="one">One</span>
+            <span class="event">Event</span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="Home.html" class="active">Home</a></li>
+                <li><a href="Venue.html">Venue</a></li>
+                <li><a href="Suppliers.html">Suppliers</a></li>
+                <li><a href="Media.html">Media</a></li>
+                <li><a href="About.html">About</a></li>
+                <li><a href="Contactus.html">Contact Us</a></li>
+                <li><a href="Login.html">Login</a></li>
+                <li><a href="Signup.html">Sign Up</a></li>
+            </ul>
+        </nav>
+    </header>
+
+<div class="container">
+  <div class="left-section">
+    <img src="https://png.pngtree.com/background/20230612/original/pngtree-black-and-white-photograph-of-an-indian-couple-picture-image_3185469.jpg" alt="Wedding Decor" class="background-img">
+    <div class="left-overlay">
+      <h1>We bring<br>dream weddings<br>to life!</h1>
+      <p class="sub-text">Where Tranquility Meets Transformation.</p>
+    </div>
+  </div>
+  <div class="right-section">
+    <div class="login-box">
+      <h2>Login</h2>
+      <p>Welcome back, we are glad you're feeling beautiful today.<br>Login to continue</p>
+      <form>
+        <input type="email" placeholder="Email" required>
+        <input type="password" placeholder="Password" required>
+        <div class="remember-row">
+          <input type="checkbox" id="remember-me">
+          <label for="remember-me">Remember me</label>
+        </div>
+        <button type="submit">Login</button>
+      </form>
+      <p class="register-link">Already have an account? <a href="#">Register</a></p>
+    </div>
+  </div>
+</div>
+
+
+
+    <footer class="footer-section">
+  <div class="footer-row">
+    <div class="footer-logo-social">
+      <div class="footer-logo">
+        <span class="footer-logo-one">One</span><br>
+        <span class="footer-event-text">Event</span>
+      </div>
+      <div class="footer-social">
+        <span>Social Media</span>
+        <div class="footer-icons">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-block">
+      <div class="footer-title">Venues</div>
+      <ul>
+        <li>Chennai</li>
+        <li>Mumbai</li>
+        <li>Dubai</li>
+        <li>Delhi</li>
+        <li>Madurai</li>
+        <li>Kanniyakumari</li>
+      </ul>
+    </div>
+    <div class="footer-block">
+      <div class="footer-title">Suppliers</div>
+      <ul>
+        <li>Photographers</li>
+        <li>Decorators</li>
+        <li>Venues Planner</li>
+        <li>Choreographers</li>
+        <li>Designers</li>
+        <li>Makeup Artists</li>
+      </ul>
+    </div>
+    <div class="footer-block">
+      <div class="footer-title">Quick Links</div>
+      <ul>
+        <li>About Us</li>
+        <li>Careers</li>
+        <li>Contact Us</li>
+        <li>Privacy Policy</li>
+        <li>Terms & Conditions</li>
+      </ul>
+    </div>
+    <div class="footer-block">
+      <div class="footer-title">Newsletter</div>
+      <div>
+        <div class="footer-news-text">Subscribe To Get Latest Media Updates</div>
+        <button class="footer-chat-btn">Live Chat</button>
+      </div>
+    </div>
+  </div>
+  <div class="footer-credit">
+    Made with love by <a href="#" target="_blank">thecreation.design</a>
+  </div>
+</footer>  
+</body>
+</html>

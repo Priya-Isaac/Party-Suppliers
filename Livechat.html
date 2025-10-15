@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>One Event</title>
+    <link rel="stylesheet" href="Party.css">
+    <style>
+body {
+  margin: 0;
+  background: #fcfcf6;
+  font-family: 'Poppins', Arial, sans-serif;
+}
+
+.main-whatsapp-section {
+  min-height: 100vh;
+  background: #fcfcf6;
+}
+
+.wa-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 38px;
+  background: transparent;
+}
+
+.wa-logo-btn {
+  background: #25d366;
+  color: #fff;
+  border: none;
+  font-weight: 600;
+  padding: 6px 18px;
+  border-radius: 8px;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.wa-nav {
+  display: flex;
+  gap: 36px;
+  color: #161616;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.wa-nav span {
+  cursor: pointer;
+  position: relative;
+}
+
+.arrow {
+  font-size: 0.7em;
+  padding-left: 3px;
+}
+
+.wa-download-btn {
+  background: #25d366;
+  color: #fff;
+  border: none;
+  font-weight: 600;
+  padding: 6px 18px;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.wa-body-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 80px;
+}
+
+.wa-logo-img {
+  display: block;
+  width: 230px;
+  max-width: 80vw;
+  margin-bottom: 38px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 18px rgba(0,0,0,0.05);
+}
+
+.wa-chat-btn {
+  background: #25d366;
+  color: #fff;
+  border: none;
+  font-weight: 600;
+  padding: 14px 28px;
+  border-radius: 12px;
+  font-size: 1.04rem;
+  cursor: pointer;
+  margin-bottom: 25px;
+  margin-top: 12px;
+}
+
+.wa-download-text {
+  color: #222;
+  font-size: 0.98rem;
+  text-align: center;
+  margin-top: 12px;
+}
+
+.wa-dl-link {
+  color: #25d366;
+  font-weight: 560;
+  text-decoration: underline;
+  margin-top: 8px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 900px) {
+  .wa-header {
+    flex-direction: column;
+    gap: 18px;
+    padding: 18px 8px;
+  }
+  .wa-nav {
+    gap: 18px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .wa-logo-img {
+    width: 160px;
+  }
+}
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <span class="one">One</span>
+            <span class="event">Event</span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="Home.html" class="active">Home</a></li>
+                <li><a href="Venue.html">Venue</a></li>
+                <li><a href="Suppliers.html">Suppliers</a></li>
+                <li><a href="Media.html">Media</a></li>
+                <li><a href="About.html">About</a></li>
+                <li><a href="Contactus.html">Contact Us</a></li>
+                <li><a href="Login.html">Login</a></li>
+                <li><a href="Signup.html">Sign Up</a></li>
+            </ul>
+        </nav>
+    </header>
+
+<div class="main-whatsapp-section">
+  <header class="wa-header">
+    <button class="wa-btn wa-logo-btn">
+      <img src="https://www.freepnglogos.com/uploads/whatsapp-png-logo-6.png" alt="WhatsApp" style="height:18px;margin-right:7px;vertical-align:middle;" />
+      WhatsApp
+    </button>
+
+    <nav class="wa-nav">
+      <span>Features <span class="arrow">&#9662;</span></span>
+      <span>Privacy</span>
+      <span>Help Center</span>
+      <span>Blog</span>
+      <span>For Business</span>
+      <span>Apps</span>
+    </nav>
+
+    <button class="wa-btn wa-download-btn">Download</button>
+  </header>
+
+  <main class="wa-body-content">
+    <img src="Screenshot (117).png" alt="One Event Logo" class="wa-logo-img">
+    <button class="wa-btn wa-chat-btn">Continue With Chat</button>
+    <p class="wa-download-text">
+      Don’t have WhatsApp yet ?<br>
+      <a href="#" class="wa-dl-link">Download</a>
+    </p>
+  </main>
+</div>
+
+
+
+    <footer class="footer-section">
+  <div class="footer-row">
+    <div class="footer-logo-social">
+      <div class="footer-logo">
+        <span class="footer-logo-one">One</span><br>
+        <span class="footer-event-text">Event</span>
+      </div>
+      <div class="footer-social">
+        <span>Social Media</span>
+        <div class="footer-icons">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-block">
+      <div class="footer-title">Venues</div>
+      <ul>
+        <li>Chennai</li>
+        <li>Mumbai</li>
+        <li>Dubai</li>
+        <li>Delhi</li>
+        <li>Madurai</li>
+        <li>Kanniyakumari</li>
+      </ul>
+    </div>
+    <div class="footer-block">
+      <div class="footer-title">Suppliers</div>
+      <ul>
+        <li>Photographers</li>
+        <li>Decorators</li>
+        <li>Venues Planner</li>
+        <li>Choreographers</li>
+        <li>Designers</li>
+        <li>Makeup Artists</li>
+      </ul>
+    </div>
+    <div class="footer-block">
+      <div class="footer-title">Quick Links</div>
+      <ul>
+        <li>About Us</li>
+        <li>Careers</li>
+        <li>Contact Us</li>
+        <li>Privacy Policy</li>
+        <li>Terms & Conditions</li>
+      </ul>
+    </div>
+    <div class="footer-block">
+      <div class="footer-title">Newsletter</div>
+      <div>
+        <div class="footer-news-text">Subscribe To Get Latest Media Updates</div>
+        <button class="footer-chat-btn">Live Chat</button>
+      </div>
+    </div>
+  </div>
+  <div class="footer-credit">
+    Made with love by <a href="#" target="_blank">thecreation.design</a>
+  </div>
+</footer>  
+</body>
+</html>

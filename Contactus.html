@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>One Event</title>
+    <link rel="stylesheet" href="Party.css">
+    <style>
+.contact-container {
+  display: flex;
+  justify-content: space-between;
+  max-width: 1100px;
+  margin: 40px auto;
+  gap: 48px;
+}
+
+.contact-form {
+  flex: 1;
+  min-width: 320px;
+  margin-right: 18px;
+}
+
+.contact-form h2 {
+  margin-bottom: 18px;
+  font-size: 3rem;
+  font-weight: 600;
+}
+
+.contact-form label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #333;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 50px;
+  border: 1px solid #d4d4d4;
+  border-radius: 5px;
+  font-size: 1.2rem;
+  background: #f7f7f7;
+  resize: vertical;
+}
+
+.submit-btn {
+  background: #bdbdbd;
+  color: #fff;
+  width: 100%;
+  padding: 12px 0;
+  border: none;
+  border-radius: 5px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.submit-btn:hover {
+  background: #8d8d8d;
+}
+
+.contact-info {
+  flex: 1;
+  min-width: 330px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.info-block h3 {
+  margin-bottom: 4px;
+  font-size: 1.6rem;
+  font-weight: 600;
+}
+
+.info-block p {
+  font-size: 1.3rem;
+  font-weight: 400;
+  color: #222;
+  margin: 0 0 8px 0;
+}
+
+.info-block a {
+  color: #356ae6;
+  text-decoration: underline;
+  font-weight: 500;
+}
+
+@media (max-width: 900px) {
+  .contact-container {
+    flex-direction: column;
+    gap: 0;
+  }
+  .contact-form, .contact-info {
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+  }
+}
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <span class="one">One</span>
+            <span class="event">Event</span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="Home.html" class="active">Home</a></li>
+                <li><a href="Venue.html">Venue</a></li>
+                <li><a href="Suppliers.html">Suppliers</a></li>
+                <li><a href="Media.html">Media</a></li>
+                <li><a href="About.html">About</a></li>
+                <li><a href="Contactus.html">Contact Us</a></li>
+                <li><a href="Login.html">Login</a></li>
+                <li><a href="Signup.html">Sign Up</a></li>
+            </ul>
+        </nav>
+    </header>
+
+<section class="banner">
+        <img src="hands.webp" alt="banner image" class="banner-bg">
+        </section>
+
+<div class="contact-container">
+  <div class="contact-form">
+    <h2>Say Hello!</h2>
+    <form>
+      <label for="name">Full Name</label>
+      <input type="text" id="name" placeholder="Enter Name" required>
+
+      <label for="number">Contact Number</label>
+      <input type="text" id="number" placeholder="Contact Number" required>
+
+      <label for="email">Email Address</label>
+      <input type="email" id="email" placeholder="Email Address" required>
+
+      <label for="message">Message</label>
+      <textarea id="message" rows="4" placeholder="Enter Your Message" required></textarea>
+
+      <button type="submit" class="submit-btn">Submit</button>
+    </form>
+  </div>
+  <div class="contact-info">
+    <div class="info-block">
+      <h3>Vendors</h3>
+      <p>If you are a registered vendor or a business looking to promote your brand on our portal, please send in your queries at <a href="mailto:vendors@comany.com">vendors@comany.com</a></p>
+    </div>
+    <div class="info-block">
+      <h3>Marketing Collaborations</h3>
+      <p>For brand collaborations - sponsored content, social media activations etc., please write into <a href="mailto:partnerships@comany.com">partnerships@comany.com</a></p>
+    </div>
+    <div class="info-block">
+      <h3>Wedding Submissions</h3>
+      <p>&lt;Company Name&gt; features wedding across cultures, styles and budgets. To submit your wedding, kindly email us 15–20 photos at <a href="mailto:submissions@comany.com">submissions@comany.com</a></p>
+    </div>
+    <div class="info-block">
+      <h3>Careers</h3>
+      <p>We are a team of passionate young minds looking to reinvent the wedding space. Please check our careers page for current openings and email us at <a href="mailto:hr@comany.com">hr@comany.com</a></p>
+    </div>
+    <div class="info-block">
+      <h3>Customers</h3>
+      <p>We love to hear from our precious users. For any feedback or queries simply write in to <a href="mailto:info@comany.com">info@comany.com</a></p>
+    </div>
+  </div>
+</div>
+
+<div class="wedding-card">
+    <img src="https://tse4.mm.bing.net/th/id/OIP.HrJ8qYWdh9cWd4ii-DwM0QHaLH?cb=12&w=600&h=900&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Wedding Photography" class="wedding-img">
+    <div class="wedding-content">
+        <h3 class="wedding-title">Yours Dreams, Our Dreams...</h3>
+        <p class="wedding-desc">The "best" wedding photography style is subjective and depends on the couple's preferences.</p>
+        <button class="wedding-btn">View</button>
+    </div>
+</div>
+
+
+    <footer class="footer-section">
+  <div class="footer-row">
+    <div class="footer-logo-social">
+      <div class="footer-logo">
+        <span class="footer-logo-one">One</span><br>
+        <span class="footer-event-text">Event</span>
+      </div>
+      <div class="footer-social">
+        <span>Social Media</span>
+        <div class="footer-icons">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-block">
+      <div class="footer-title">Venues</div>
+      <ul>
+        <li>Chennai</li>
+        <li>Mumbai</li>
+        <li>Dubai</li>
+        <li>Delhi</li>
+        <li>Madurai</li>
+        <li>Kanniyakumari</li>
+      </ul>
+    </div>
+    <div class="footer-block">
+      <div class="footer-title">Suppliers</div>
+      <ul>
+        <li>Photographers</li>
+        <li>Decorators</li>
+        <li>Venues Planner</li>
+        <li>Choreographers</li>
+        <li>Designers</li>
+        <li>Makeup Artists</li>
+      </ul>
+    </div>
+    <div class="footer-block">
+      <div class="footer-title">Quick Links</div>
+      <ul>
+        <li>About Us</li>
+        <li>Careers</li>
+        <li>Contact Us</li>
+        <li>Privacy Policy</li>
+        <li>Terms & Conditions</li>
+      </ul>
+    </div>
+    <div class="footer-block">
+      <div class="footer-title">Newsletter</div>
+      <div>
+        <div class="footer-news-text">Subscribe To Get Latest Media Updates</div>
+        <button class="footer-chat-btn">Live Chat</button>
+      </div>
+    </div>
+  </div>
+  <div class="footer-credit">
+    Made with love by <a href="#" target="_blank">thecreation.design</a>
+  </div>
+</footer>  
+</body>
+</html>
